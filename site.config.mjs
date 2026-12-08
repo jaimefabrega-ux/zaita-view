@@ -27,7 +27,7 @@ export default {
     description:
       "P.H. Zaita View: apartamentos de dos recámaras en tres pisos en Villa Zaita, frente a Plaza Villa Zaita y cerca de escuela. Agenda tu visita.",
     // URL pública final del sitio (para Open Graph, canonical y sitemap). Ej.: "https://zaitaview.com"
-    siteUrl: "https://jaimefabrega-ux.github.io/zaita-view",
+    siteUrl: "https://zaitaview.com",
     ogImage: "/img/og-zaita-view.jpg",
     locale: "es_PA",
   },
