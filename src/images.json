@@ -1,0 +1,82 @@
+{
+  "mapa-entorno": {
+    "width": 1254,
+    "height": 458,
+    "widths": [
+      480,
+      800,
+      1200,
+      1254
+    ]
+  },
+  "planta-tipo": {
+    "width": 3900,
+    "height": 1445,
+    "widths": [
+      480,
+      800,
+      1200,
+      1600,
+      2400
+    ]
+  },
+  "render-esquina": {
+    "width": 1122,
+    "height": 1402,
+    "widths": [
+      480,
+      800,
+      1122
+    ]
+  },
+  "render-frontal": {
+    "width": 1360,
+    "height": 684,
+    "widths": [
+      480,
+      800,
+      1200,
+      1360
+    ]
+  },
+  "tipo-a-plano": {
+    "width": 840,
+    "height": 725,
+    "widths": [
+      480,
+      800,
+      840
+    ]
+  },
+  "tipo-a-ubicacion": {
+    "width": 3900,
+    "height": 1445,
+    "widths": [
+      480,
+      800,
+      1200,
+      1600,
+      2400
+    ]
+  },
+  "tipo-b-plano": {
+    "width": 933,
+    "height": 665,
+    "widths": [
+      480,
+      800,
+      933
+    ]
+  },
+  "tipo-b-ubicacion": {
+    "width": 3900,
+    "height": 1445,
+    "widths": [
+      480,
+      800,
+      1200,
+      1600,
+      2400
+    ]
+  }
+}

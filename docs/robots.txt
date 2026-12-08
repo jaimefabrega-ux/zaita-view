@@ -1,0 +1,3 @@
+User-agent: *
+Allow: /
+Sitemap: https://jaimefabrega-ux.github.io/zaita-view/sitemap.xml
